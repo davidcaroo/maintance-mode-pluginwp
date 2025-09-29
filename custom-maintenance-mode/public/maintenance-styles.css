@@ -1,0 +1,165 @@
+/* Estilos frontend para Custom Maintenance Mode Pro */
+body,
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #fff 0%, #F8F9FA 100%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.maintenance-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.maintenance-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 32px #0F52BA22;
+    animation: fadeIn 0.8s;
+}
+
+.logo-section {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: fadeIn 0.8s;
+}
+
+.company-logo {
+    max-width: 250px;
+    height: auto;
+    opacity: 0;
+    animation: fadeInLogo 1s forwards;
+}
+
+@keyframes fadeInLogo {
+    to {
+        opacity: 1;
+    }
+}
+
+.animation-section {
+    display: inline-block;
+    margin-left: 60px;
+    vertical-align: middle;
+    animation: fadeIn 1s 0.2s forwards;
+}
+
+.construction-gif {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.message-section {
+    margin: 60px 0 40px 0;
+    text-align: center;
+}
+
+.typed-message {
+    font-size: 24px;
+    color: #0F52BA;
+    font-weight: 500;
+    line-height: 1.6;
+    display: inline-block;
+    border-right: 2px solid #0F52BA;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: blink-cursor 1s steps(1) infinite;
+}
+
+@keyframes blink-cursor {
+
+    0%,
+    100% {
+        border-color: #0F52BA;
+    }
+
+    50% {
+        border-color: transparent;
+    }
+}
+
+.countdown-section {
+    margin-top: 40px;
+    animation: fadeIn 1s 1s forwards;
+}
+
+.countdown-timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    justify-items: center;
+}
+
+.time-unit {
+    background: #E8F2FF;
+    border: 2px solid #0F52BA;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px #0F52BA11;
+    transition: box-shadow 0.3s;
+}
+
+.time-unit:hover {
+    box-shadow: 0 4px 16px #0F52BA33;
+}
+
+.time-number {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0A3A82;
+    display: block;
+}
+
+.time-label {
+    font-size: 14px;
+    color: #0F52BA;
+    text-transform: uppercase;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .maintenance-container {
+        padding: 16px;
+    }
+
+    .company-logo,
+    .construction-gif {
+        max-width: 200px;
+        height: auto;
+    }
+
+    .animation-section {
+        margin-left: 0;
+        display: block;
+        text-align: center;
+    }
+
+    .countdown-timer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .time-number {
+        font-size: 36px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
